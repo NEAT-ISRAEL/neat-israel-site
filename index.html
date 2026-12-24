@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEAT Israel — אפליקציות שנבנות בישראל</title>
+<meta name="description" content="NEAT Israel: פיצוחים X, תיאוריה X, דפ״ר X ו-Stubbricks X. אפליקציות ישראליות מאת אליעזר קקון ונדב אטיאס.">
+<link rel="icon" href="assets/neat-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4efe4;--ink:#17201c;--red:#c8402a;--teal:#0f6b5c;--yellow:#e9b44c;--line:#17201c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Heebo,Arial,sans-serif;background-image:repeating-linear-gradient(transparent 0 31px,rgba(23,32,28,.055) 31px 32px)}
+a{color:inherit}.mono{font-family:"IBM Plex Mono",monospace;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:10px 5vw}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900}.brand img{width:42px;height:42px;object-fit:contain}
+nav{display:flex;gap:22px;font-weight:700}nav a{text-decoration:none;border-bottom:3px solid transparent}nav a:hover{border-color:var(--red)}
+.hero{padding:7vw 5vw 4vw;display:grid;grid-template-columns:1.35fr .65fr;gap:5vw;border-bottom:2px solid var(--line)}
+.kicker{color:var(--red);font-weight:900}.kicker:before{content:"● ";font-size:.7em}
+h1{font-family:"Frank Ruhl Libre",serif;font-size:clamp(3.2rem,9vw,8.5rem);line-height:.92;margin:.15em 0;font-weight:900}
+h1 em{font-style:normal;color:var(--teal);text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:.09em;text-underline-offset:.12em}
+.lede{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.65;max-width:38em}
+.stamp{align-self:end;border:3px solid var(--red);color:var(--red);padding:18px;transform:rotate(-3deg);font-weight:900;font-size:1.25rem;text-align:center;background:rgba(255,255,255,.35)}
+.stamp small{display:block;font-weight:500;color:var(--ink);margin-top:6px}
+.index{padding:0 5vw}.row{display:grid;grid-template-columns:70px 1fr 300px;gap:3vw;align-items:center;padding:4.5vw 0;border-bottom:2px solid var(--line)}
+.num{font-family:"Frank Ruhl Libre",serif;font-size:4rem;color:transparent;-webkit-text-stroke:2px var(--ink)}
+.apphead{display:flex;gap:16px;align-items:center}.apphead img{width:76px;height:76px;border:2px solid var(--line);border-radius:18px}
+h2{font-family:"Frank Ruhl Libre",serif;font-size:clamp(2.2rem,5vw,4.2rem);margin:0;line-height:1}
+.tag{font-weight:900;color:var(--teal)}p{line-height:1.7;font-size:1.05rem}
+.shot{width:100%;max-height:520px;object-fit:cover;object-position:top;border:2px solid var(--line);box-shadow:10px 10px 0 var(--yellow);transform:rotate(1.2deg)}
+.row:nth-child(even) .shot{box-shadow:-10px 10px 0 var(--teal);transform:rotate(-1.2deg)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.btn{text-decoration:none;font-weight:900;border:2px solid var(--line);padding:10px 16px;background:#fff;box-shadow:4px 4px 0 var(--line)}.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}.btn.primary{background:var(--ink);color:var(--paper)}
+.note{font-size:.9rem;opacity:.75}
+.soon{background:var(--ink);color:var(--paper);margin:0 -5vw;padding:4vw 5vw;display:grid;grid-template-columns:70px 1fr;gap:3vw}.soon .num{-webkit-text-stroke-color:var(--paper)}.soon .tag{color:var(--yellow)}
+.people{padding:6vw 5vw;border-bottom:2px solid var(--line)}
+.people h2{margin-bottom:30px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:2px solid var(--line);padding:28px;background:#fffdf6}.card:nth-child(2){transform:translateY(28px)}
+.initial{font-family:"Frank Ruhl Libre",serif;font-size:5rem;line-height:1;color:var(--red)}.card:nth-child(2) .initial{color:var(--teal)}
+.card h3{font-size:2rem;margin:8px 0}.role{font-weight:900}
+footer{padding:5vw;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}footer img{width:110px}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}.num{font-size:2.5rem}.shot{max-height:460px}.cards{grid-template-columns:1fr}.card:nth-child(2){transform:none}.soon{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><a class="brand" href="#"><img src="assets/neat-logo.png" alt="NEAT">NEAT <span class="mono">ISRAEL</span></a>
+<nav><a href="#apps">האפליקציות</a><a href="#people">מי אנחנו</a><a href="mailto:neat.israel@gmail.com">צור קשר</a></nav></header>
+
+<section class="hero"><div>
+<div class="kicker mono">סטודיו אפליקציות עצמאי · ישראל</div>
+<h1>דברים קטנים,<br>שנעשו <em>בקפידה.</em></h1>
+<p class="lede">אנחנו NEAT Israel. בונים אפליקציות בעברית — ובערבית, ובאנגלית — לאנשים אמיתיים: חידה של בוקר, מבחן תיאוריה, צו ראשון. בלי רעש מיותר. עם הרבה תשומת לב לפרטים.</p>
+<div class="btns"><a class="btn primary" href="#apps">לראות את האפליקציות ↓</a><a class="btn" href="https://pitzuchimx.com">לשחק בפיצוחים</a></div>
+</div><div class="stamp">נבנה בישראל<small>ארבע אפליקציות · שני שותפים · צוות קטן</small></div></section>
+
+<main class="index" id="apps">
+<article class="row"><div class="num">01</div><div>
+<div class="apphead"><img src="assets/pitzuchim-icon.png" alt="פיצוחים X"><div><h2>פיצוחים X</h2><div class="tag">משחקי מילים, ידע ומפות — לכל יום</div></div></div>
+<p>מילה ביום, ארבע־ארבע, גשר מילים ועוד משחקים קצרים על דף מחברת. פותחים קבוצה עם חברים ומשפחה ומשווים תוצאות — בלי לחץ ובלי רצף שצריך לשמור עליו.</p>
+<div class="btns"><a class="btn primary" href="https://pitzuchimx.com">שחקו עכשיו בדפדפן</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.neatisrael.puzzles">Google Play</a><a class="btn" href="https://apps.apple.com/il/app/id6840945222">App Store</a></div>
+</div><img class="shot" src="assets/pitzuchim-shot.jpg" alt="מסך פיצוחים X"></article>
+
+<article class="row"><div class="num">02</div><div>
+<div class="apphead"><img src="assets/theoryx-icon.png" alt="תיאוריה X"><div><h2>תיאוריה X</h2><div class="tag">מתכוננים למבחן התיאוריה בכיף</div></div></div>
+<p>מפה, משחקים וסימולציית מבחן, בעברית ובערבית. כל 1,802 השאלות מהמאגר הפתוח, עם מעקב התקדמות וסקירת טעויות — עד שמרגישים מוכנים באמת.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/il/app/id6844188351">App Store</a><span class="btn" aria-disabled="true">Android — בקרוב</span></div>
+<p class="note">אפליקציה עצמאית, לא רשמית ולא קשורה למשרד התחבורה או לרשות הרישוי.</p>
+</div><img class="shot" src="assets/theoryx-shot.jpg" alt="מסך תיאוריה X"></article>
+
+<article class="row"><div class="num">03</div><div>
+<div class="apphead"><img src="assets/daparx-icon.png" alt="דפ״ר X"><div><h2>דפ״ר X</h2><div class="tag">תרגול עצמאי לצו ראשון</div></div></div>
+<p>ארבעת חלקי המבחן הפסיכוטכני, הסבר לכל שאלה וסימולציה מלאה שמסתיימת בדרגה משוערת. מגיעים לצו הראשון רגועים יותר, כי כבר יודעים איך זה מרגיש.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/il/app/id6848298925">App Store</a><span class="btn" aria-disabled="true">Android — בקרוב</span></div>
+<p class="note">אפליקציה עצמאית — לא מטעם צה״ל, מיטב או מתגייסים, ובלי הבטחת ציון. השאלות מקוריות ובסגנון המבחן.</p>
+</div><img class="shot" src="assets/daparx-shot.jpg" alt="מסך דפ״ר X"></article>
+
+<article class="soon"><div class="num">04</div><div>
+<h2>Stubbricks X</h2><div class="tag">הבא בתור</div>
+<p>המשחק החדש שלנו כבר בבדיקות. פרטים בקרוב — בינתיים, <a href="https://stubbricksx.com">stubbricksx.com</a> שמור לו.</p>
+</div></article>
+</main>
+
+<section class="people" id="people"><div class="kicker mono">השותפים</div><h2>שני אנשים.<br>כל האפליקציות.</h2>
+<div class="cards">
+<div class="card"><div class="initial">א</div><h3>אליעזר קקון</h3><div class="role">שותף־מייסד</div><p>בונה את המוצרים של NEAT Israel — מהרעיון הראשון ועד לגרסה שבחנות.</p></div>
+<div class="card"><div class="initial">נ</div><h3>נדב אטיאס</h3><div class="role">שותף־מייסד</div><p>שותף בבניית האפליקציות ובהוצאתן לאור, גרסה אחרי גרסה.</p></div>
+</div></section>
+
+<footer><div><img src="assets/neat-logo.png" alt="NEAT"><p><b>NEAT Israel</b><br><a href="mailto:neat.israel@gmail.com">neat.israel@gmail.com</a></p></div>
+<p class="mono">pitzuchimx.com · neat-israel.com · stubbricksx.com<br>© 2026 NEAT Israel</p></footer>
+</body></html>

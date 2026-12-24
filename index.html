@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEAT Israel — אפליקציות שנבנות בישראל</title>
-<meta name="description" content="NEAT Israel: פיצוחים X, תיאוריה X, דפ״ר X ו-Stubbricks X. אפליקציות ישראליות מאת אליעזר קקון ונדב אטיאס.">
+<meta name="description" content="NEAT Israel: פיצוחים X, תיאוריה X, דפ״ר X ו-Stubbricks X. אפליקציות ישראליות מאת נדב אטיאס ואליעזר קקון.">
 <link rel="icon" href="assets/neat-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -35,12 +35,16 @@ h2{font-family:"Frank Ruhl Libre",serif;font-size:clamp(2.2rem,5vw,4.2rem);margi
 .card{border:2px solid var(--line);padding:28px;background:#fffdf6}.card:nth-child(2){transform:translateY(28px)}
 .initial{font-family:"Frank Ruhl Libre",serif;font-size:5rem;line-height:1;color:var(--red)}.card:nth-child(2) .initial{color:var(--teal)}
 .card h3{font-size:2rem;margin:8px 0}.role{font-weight:900}
+.contact{padding:6vw 5vw;border-bottom:2px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:24px 5vw;align-items:center}
+.contact p{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:30em}
+.call{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px;padding:22px 0;border-bottom:2px solid var(--line);text-decoration:none;font-weight:900;font-size:1.35rem}.call:first-child{border-top:2px solid var(--line)}
+.call bdi{font-size:clamp(1.6rem,2.8vw,2.3rem);color:var(--teal);white-space:nowrap}.call:hover bdi,.call:focus-visible bdi{color:var(--red)}
 footer{padding:5vw;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}footer img{width:110px}
-@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}.num{font-size:2.5rem}.shot{max-height:460px}.cards{grid-template-columns:1fr}.card:nth-child(2){transform:none}.soon{grid-template-columns:1fr}}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}.num{font-size:2.5rem}.shot{max-height:460px}.cards,.contact{grid-template-columns:1fr}.card:nth-child(2){transform:none}.soon{grid-template-columns:1fr}}
 </style></head>
 <body>
 <header><a class="brand" href="#"><img src="assets/neat-logo.png" alt="NEAT">NEAT <span class="mono">ISRAEL</span></a>
-<nav><a href="#apps">האפליקציות</a><a href="#people">מי אנחנו</a><a href="mailto:neat.israel@gmail.com">צור קשר</a></nav></header>
+<nav><a href="#apps">האפליקציות</a><a href="#people">מי אנחנו</a><a href="#contact">צור קשר</a></nav></header>
 
 <section class="hero"><div>
 <div class="kicker mono">סטודיו אפליקציות עצמאי · ישראל</div>
@@ -78,9 +82,15 @@ footer{padding:5vw;display:flex;justify-content:space-between;gap:30px;flex-wrap
 
 <section class="people" id="people"><div class="kicker mono">השותפים</div><h2>שני אנשים.<br>כל האפליקציות.</h2>
 <div class="cards">
-<div class="card"><div class="initial">א</div><h3>אליעזר קקון</h3><div class="role">שותף־מייסד</div><p>בונה את המוצרים של NEAT Israel — מהרעיון הראשון ועד לגרסה שבחנות.</p></div>
 <div class="card"><div class="initial">נ</div><h3>נדב אטיאס</h3><div class="role">שותף־מייסד</div><p>בונה את המוצרים של NEAT Israel — מהרעיון הראשון ועד לגרסה שבחנות.</p></div>
+<div class="card"><div class="initial">א</div><h3>אליעזר קקון</h3><div class="role">שותף־מייסד</div><p>בונה את המוצרים של NEAT Israel — מהרעיון הראשון ועד לגרסה שבחנות.</p></div>
 </div></section>
+
+<section class="contact" id="contact"><div><div class="kicker mono">צור קשר</div><h2>יש לכם פרויקט?<br>דברו איתנו.</h2>
+<p>אנחנו יכולים לקחת כל פרויקט וליישם אותו מקצה לקצה: מהרעיון הראשון ועד למוצר שעובד.</p></div>
+<div><a class="call" href="tel:+972586639337"><span>נדב אטיאס</span><bdi dir="ltr">058-663-9337</bdi></a>
+<a class="call" href="tel:+972548039876"><span>אליעזר קקון</span><bdi dir="ltr">054-803-9876</bdi></a></div>
+</section>
 
 <footer><div><img src="assets/neat-logo.png" alt="NEAT"><p><b>NEAT Israel</b><br><a href="mailto:neat.israel@gmail.com">neat.israel@gmail.com</a></p></div>
 <p class="mono">pitzuchimx.com · neat-israel.com · stubbricksx.com<br>© 2026 NEAT Israel</p></footer>

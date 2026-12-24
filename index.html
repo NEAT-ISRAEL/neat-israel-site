@@ -31,16 +31,16 @@ h2{font-family:"Frank Ruhl Libre",serif;font-size:clamp(2.2rem,5vw,4.2rem);margi
 .note{font-size:.9rem;opacity:.75}
 .soon{background:var(--ink);color:var(--paper);margin:0 -5vw;padding:4vw 5vw;display:grid;grid-template-columns:70px 1fr;gap:3vw}.soon .num{-webkit-text-stroke-color:var(--paper)}.soon .tag{color:var(--yellow)}
 .people{padding:6vw 5vw;border-bottom:2px solid var(--line)}
-.people h2{margin-bottom:30px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.card{border:2px solid var(--line);padding:28px;background:#fffdf6}.card:nth-child(2){transform:translateY(28px)}
+.people .lede{margin:18px 0 30px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:2px solid var(--line);padding:28px;background:#fffdf6}
 .initial{font-family:"Frank Ruhl Libre",serif;font-size:5rem;line-height:1;color:var(--red)}.card:nth-child(2) .initial{color:var(--teal)}
 .card h3{font-size:2rem;margin:8px 0}.role{font-weight:900}
 .contact{padding:6vw 5vw;border-bottom:2px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:24px 5vw;align-items:center}
 .contact p{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:30em}
 .call{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px;padding:22px 0;border-bottom:2px solid var(--line);text-decoration:none;font-weight:900;font-size:1.35rem}.call:first-child{border-top:2px solid var(--line)}
-.call bdi{font-size:clamp(1.6rem,2.8vw,2.3rem);color:var(--teal);white-space:nowrap}.call:hover bdi,.call:focus-visible bdi{color:var(--red)}
+.call bdi{font-size:clamp(1.6rem,2.8vw,2.3rem);color:var(--teal);white-space:nowrap}.mail bdi{font-size:clamp(1.15rem,2vw,1.6rem)}.call:hover bdi,.call:focus-visible bdi{color:var(--red)}
 footer{padding:5vw;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}footer img{width:110px}
-@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}.num{font-size:2.5rem}.shot{max-height:460px}.cards,.contact{grid-template-columns:1fr}.card:nth-child(2){transform:none}.soon{grid-template-columns:1fr}}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}.num{font-size:2.5rem}.shot{max-height:460px}.cards,.contact{grid-template-columns:1fr}.soon{grid-template-columns:1fr}}
 </style></head>
 <body>
 <header><a class="brand" href="#"><img src="assets/neat-logo.png" alt="NEAT">NEAT <span class="mono">ISRAEL</span></a>
@@ -81,15 +81,17 @@ footer{padding:5vw;display:flex;justify-content:space-between;gap:30px;flex-wrap
 </main>
 
 <section class="people" id="people"><div class="kicker mono">השותפים</div><h2>שני אנשים.<br>כל האפליקציות.</h2>
+<p class="lede">סטודיו ישראלי קטן, לאפליקציות פשוטות שנעים לחזור אליהן.</p>
 <div class="cards">
-<div class="card"><div class="initial">נ</div><h3>נדב אטיאס</h3><div class="role">שותף־מייסד</div><p>בונה את המוצרים של NEAT Israel — מהרעיון הראשון ועד לגרסה שבחנות.</p></div>
-<div class="card"><div class="initial">א</div><h3>אליעזר קקון</h3><div class="role">שותף־מייסד</div><p>בונה את המוצרים של NEAT Israel — מהרעיון הראשון ועד לגרסה שבחנות.</p></div>
+<div class="card"><div class="initial">נ</div><h3>נדב אטיאס</h3><div class="role">שותף־מייסד</div></div>
+<div class="card"><div class="initial">א</div><h3>אליעזר קקון</h3><div class="role">שותף־מייסד</div></div>
 </div></section>
 
 <section class="contact" id="contact"><div><div class="kicker mono">צור קשר</div><h2>יש לכם פרויקט?<br>דברו איתנו.</h2>
-<p>אנחנו יכולים לקחת כל פרויקט וליישם אותו מקצה לקצה: מהרעיון הראשון ועד למוצר שעובד.</p></div>
+<p>אנחנו יכולים לקחת כל פרויקט וליישם אותו מקצה לקצה.</p></div>
 <div><a class="call" href="tel:+972586639337"><span>נדב אטיאס</span><bdi dir="ltr">058-663-9337</bdi></a>
-<a class="call" href="tel:+972548039876"><span>אליעזר קקון</span><bdi dir="ltr">054-803-9876</bdi></a></div>
+<a class="call" href="tel:+972548039876"><span>אליעזר קקון</span><bdi dir="ltr">054-803-9876</bdi></a>
+<a class="call mail" href="mailto:neat.israel@gmail.com"><span>מייל</span><bdi dir="ltr">neat.israel@gmail.com</bdi></a></div>
 </section>
 
 <footer><div><img src="assets/neat-logo.png" alt="NEAT"><p><b>NEAT Israel</b><br><a href="mailto:neat.israel@gmail.com">neat.israel@gmail.com</a></p></div>
